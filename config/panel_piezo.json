@@ -1,6 +1,6 @@
 {
- "choisi_le": "2026-11-14",
- "valide_jusqu_au": "2026-12-14",
+ "choisi_le": "2026-12-15",
+ "valide_jusqu_au": "2027-01-14",
  "stations": {
   "00665X0016/S1": "02 Bois-lès-Pargny",
   "01194X0069/S1": "14 Bény-sur-Mer",
@@ -12,7 +12,7 @@
   "03282X0043/S1": "45 Engenville",
   "01086X0011/LS4": "51 Bourgogne-Fresne",
   "00146B0007/F1": "59 Lille",
-  "02713X0105/PZ1": "67 Gresswiller",
+  "02343X0003/561": "67 Weitbruch",
   "05664X0048/P": "86 Lencloître"
  }
 }
